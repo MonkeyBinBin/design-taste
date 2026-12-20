@@ -2,6 +2,54 @@
 
 讓 coding agent（Claude Code、Codex 等支援 `SKILL.md` 的工具）像設計師一樣做視覺產出：簡報、網頁、landing page、dashboard、報告、海報、社群圖、履歷。
 
+## 範例
+
+每張圖的概念、色彩和字體都從 brief 與參考推導出來，不是套模板。點圖可以看原始檔與方向卡。
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="skills/design-taste/references/sec-casefile/"><img src="docs/showcase/01-sec-casefile.jpg" alt="事故調查卷宗 · 簡報"></a>
+      <br><sub>事故調查卷宗 · 簡報</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="skills/design-taste/references/zine-fest/"><img src="docs/showcase/02-zine-fest.jpg" alt="套印海報 · 網頁"></a>
+      <br><sub>套印海報 · 網頁</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="skills/design-taste/references/coffee-swatch/"><img src="docs/showcase/03-coffee-swatch.jpg" alt="風味色票 · 社群圖"></a>
+      <br><sub>風味色票 · 社群圖</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="skills/design-taste/references/cycling-report/"><img src="docs/showcase/04-cycling-report.jpg" alt="單車節點路網 · A4 報告"></a>
+      <br><sub>單車節點路網 · A4 報告</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="skills/design-taste/references/build-pitstop/"><img src="docs/showcase/05-build-pitstop.jpg" alt="進站換胎 · 多頁簡報"></a>
+      <br><sub>進站換胎 · 多頁簡報</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="skills/design-taste/references/solar-almanac/"><img src="docs/showcase/06-solar-almanac.jpg" alt="太陽曆書 · dashboard"></a>
+      <br><sub>太陽曆書 · dashboard</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="skills/design-taste/references/tide-plate/"><img src="docs/showcase/07-tide-plate.jpg" alt="圖鑑圖版 · 海報"></a>
+      <br><sub>圖鑑圖版 · 海報</sub>
+    </td>
+    <td width="50%" align="center" valign="middle">
+      同一套流程，七份 brief 推導出七種完全不同的方向。<br><br>
+      每份都附方向卡（<code>direction.md</code>）與原始 HTML，<br>
+      完整列表見 <a href="skills/design-taste/references/">references/</a>。
+    </td>
+  </tr>
+</table>
+
 ## 安裝
 
 用 [Skills CLI](https://skills.sh)：
